@@ -1,0 +1,51 @@
+Symbol,Name,Sector,Current_Price,Last_Updated
+AAPL,Apple Inc.,Information Technology,234.50,2026-12-01
+MSFT,Microsoft Corporation,Information Technology,428.75,2026-12-01
+NVDA,NVIDIA Corporation,Information Technology,142.30,2026-12-01
+GOOGL,Alphabet Inc. (Class A),Communication Services,176.40,2026-12-01
+AMZN,Amazon.com Inc.,Consumer Discretionary,210.85,2026-12-01
+META,Meta Platforms Inc.,Communication Services,592.10,2026-12-01
+TSLA,Tesla Inc.,Consumer Discretionary,348.20,2026-12-01
+BRK.B,Berkshire Hathaway Inc.,Financials,472.60,2026-12-01
+JPM,JPMorgan Chase & Co.,Financials,244.90,2026-12-01
+V,Visa Inc.,Financials,312.40,2026-12-01
+MA,Mastercard Incorporated,Financials,524.15,2026-12-01
+UNH,UnitedHealth Group Incorporated,Health Care,589.30,2026-12-01
+JNJ,Johnson & Johnson,Health Care,154.80,2026-12-01
+LLY,Eli Lilly and Company,Health Care,795.60,2026-12-01
+PG,Procter & Gamble Co.,Consumer Staples,174.25,2026-12-01
+WMT,Walmart Inc.,Consumer Staples,92.40,2026-12-01
+COST,Costco Wholesale Corporation,Consumer Staples,962.80,2026-12-01
+KO,The Coca-Cola Company,Consumer Staples,63.55,2026-12-01
+PEP,PepsiCo Inc.,Consumer Staples,160.90,2026-12-01
+HD,The Home Depot Inc.,Consumer Discretionary,422.10,2026-12-01
+MCD,McDonald's Corporation,Consumer Discretionary,294.75,2026-12-01
+NKE,NIKE Inc.,Consumer Discretionary,78.40,2026-12-01
+SBUX,Starbucks Corporation,Consumer Discretionary,101.25,2026-12-01
+XOM,Exxon Mobil Corporation,Energy,118.60,2026-12-01
+CVX,Chevron Corporation,Energy,161.35,2026-12-01
+BAC,Bank of America Corporation,Financials,46.80,2026-12-01
+WFC,Wells Fargo & Company,Financials,74.20,2026-12-01
+GS,The Goldman Sachs Group Inc.,Financials,598.40,2026-12-01
+AVGO,Broadcom Inc.,Information Technology,168.90,2026-12-01
+ORCL,Oracle Corporation,Information Technology,184.50,2026-12-01
+CRM,Salesforce Inc.,Information Technology,336.70,2026-12-01
+ADBE,Adobe Inc.,Information Technology,518.20,2026-12-01
+AMD,Advanced Micro Devices Inc.,Information Technology,138.45,2026-12-01
+INTC,Intel Corporation,Information Technology,24.15,2026-12-01
+CSCO,Cisco Systems Inc.,Information Technology,59.30,2026-12-01
+QCOM,QUALCOMM Incorporated,Information Technology,162.75,2026-12-01
+IBM,International Business Machines,Information Technology,226.40,2026-12-01
+NFLX,Netflix Inc.,Communication Services,886.50,2026-12-01
+DIS,The Walt Disney Company,Communication Services,116.80,2026-12-01
+T,AT&T Inc.,Communication Services,23.15,2026-12-01
+VZ,Verizon Communications Inc.,Communication Services,43.90,2026-12-01
+PFE,Pfizer Inc.,Health Care,26.10,2026-12-01
+MRK,Merck & Co. Inc.,Health Care,102.45,2026-12-01
+ABBV,AbbVie Inc.,Health Care,178.90,2026-12-01
+TMO,Thermo Fisher Scientific Inc.,Health Care,534.60,2026-12-01
+CAT,Caterpillar Inc.,Industrials,398.20,2026-12-01
+BA,The Boeing Company,Industrials,156.30,2026-12-01
+GE,GE Aerospace,Industrials,182.40,2026-12-01
+UPS,United Parcel Service Inc.,Industrials,134.80,2026-12-01
+PYPL,PayPal Holdings Inc.,Financials,86.95,2026-12-01

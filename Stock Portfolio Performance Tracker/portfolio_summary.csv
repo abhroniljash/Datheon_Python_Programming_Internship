@@ -1,0 +1,7 @@
+Timestamp,Ticker,Company_Name,Sector,Shares,Buy_Price,Current_Price,Invested_Capital,Market_Value,Gain_Loss_Amount,Gain_Loss_Percent,Price_Source
+2026-12-02 15:22:14,AAPL,Apple Inc.,Information Technology,10,195.00,234.50,1950.00,2345.00,395.00,20.26%,SAMPLE_CSV
+2026-12-02 15:22:14,AMZN,Amazon,Consumer Discretionary,12,188.00,210.85,2256.00,2530.20,274.20,12.15%,SAMPLE_CSV
+2026-12-02 15:22:14,GOOGL,Alphabet Inc. (Class A),Communication Services,8,182.00,176.40,1456.00,1411.20,-44.80,-3.08%,SAMPLE_CSV
+2026-12-02 15:22:14,MSFT,Microsoft,Information Technology,5,410.00,428.75,2050.00,2143.75,93.75,4.57%,SAMPLE_CSV
+2026-12-02 15:22:14,NVDA,Nvidia,Information Technology,15,118.50,142.30,1777.50,2134.50,357.00,20.08%,SAMPLE_CSV
+2026-12-02 15:22:14,PORTFOLIO_TOTAL,5 Holdings,-,-,-,-,9489.50,10564.65,1075.15,11.33%,-

@@ -1,0 +1,4 @@
+# Optional packages for live market price lookups.
+# portfolio.py runs with the Python 3 standard library and sp500_tickers.csv even without these installed.
+requests>=2.31.0
+yfinance>=0.2.40
