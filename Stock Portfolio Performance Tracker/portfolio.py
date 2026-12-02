@@ -14,18 +14,19 @@ from __future__ import annotations
 import argparse
 import csv
 from datetime import datetime
+from importlib import import_module
 import os
 from pathlib import Path
 import sys
 from typing import Any, Callable
 
 try:
-    import requests
+    requests: Any = import_module("requests")
 except ImportError:  # pragma: no cover - optional dependency
     requests = None
 
 try:
-    import yfinance as yf
+    yf: Any = import_module("yfinance")
 except ImportError:  # pragma: no cover - optional dependency
     yf = None
 
