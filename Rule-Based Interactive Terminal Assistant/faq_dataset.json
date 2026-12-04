@@ -1,0 +1,35 @@
+{
+  "greetings": [
+    "hello",
+    "hi",
+    "hey",
+    "good morning",
+    "good afternoon"
+  ],
+  "faqs": [
+    {
+      "question": "What are your hours of operation?",
+      "answer": "We operate Monday through Friday from 9:00 AM to 6:00 PM IST."
+    },
+    {
+      "question": "How do I submit my internship project?",
+      "answer": "You can submit your public GitHub repository link through your Student Workspace."
+    },
+    {
+      "question": "When will I receive my certificate?",
+      "answer": "Certificates are reviewed and issued within 3-5 business days after your code review."
+    },
+    {
+      "question": "What products and services do you offer?",
+      "answer": "We offer guided Python programming internships, project-based learning tracks, automated code reviews, and developer support tools."
+    },
+    {
+      "question": "What is the pricing or refund policy for products?",
+      "answer": "Core internship tracks include free workspace access, and paid product plans are eligible for a full refund within 14 days of purchase."
+    },
+    {
+      "question": "How can I contact customer support?",
+      "answer": "You can reach customer support via your Student Workspace help desk or email support during business hours (Monday to Friday, 9:00 AM to 6:00 PM IST)."
+    }
+  ]
+}
