@@ -1,0 +1,10 @@
+[project]
+name = "enterprise-smart-inventory"
+version = "1.0.0"
+description = "OOP Enterprise Smart Inventory & Asset Management System following Python official class guidelines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

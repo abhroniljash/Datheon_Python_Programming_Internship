@@ -1,0 +1,106 @@
+{
+  "organization_name": "Datheon Enterprise Knowledge Hub",
+  "items": [
+    {
+      "type": "Book",
+      "item_id": "BK-001",
+      "title": "Clean Architecture",
+      "price": 44.99,
+      "borrow_date": null,
+      "borrower": null,
+      "author": "Robert C. Martin",
+      "page_count": 432,
+      "isbn": "978-0-13-449416-6",
+      "genre": "Software Architecture"
+    },
+    {
+      "type": "Book",
+      "item_id": "BK-002",
+      "title": "Fluent Python (2nd Ed.)",
+      "price": 64.99,
+      "borrow_date": "2026-11-18",
+      "borrower": "Ananya Verma",
+      "author": "Luciano Ramalho",
+      "page_count": 1012,
+      "isbn": "978-1-492-05635-5",
+      "genre": "Python Programming"
+    },
+    {
+      "type": "Magazine",
+      "item_id": "MG-001",
+      "title": "ACM Queue: Distributed Data",
+      "price": 16.0,
+      "borrow_date": "2026-12-01",
+      "borrower": "Liam O'Connor",
+      "issue_number": 24,
+      "publisher": "ACM Press",
+      "page_count": 72,
+      "publication_period": "Nov/Dec 2026"
+    },
+    {
+      "type": "Magazine",
+      "item_id": "MG-002",
+      "title": "IEEE Software Engineering",
+      "price": 19.5,
+      "borrow_date": null,
+      "borrower": null,
+      "issue_number": 41,
+      "publisher": "IEEE Computer Society",
+      "page_count": 88,
+      "publication_period": "Q4 2026"
+    },
+    {
+      "type": "DigitalMedia",
+      "item_id": "DM-001",
+      "title": "Cloud Native Security Bootcamp",
+      "price": 149.0,
+      "borrow_date": "2026-11-20",
+      "borrower": "Priya Nair",
+      "media_format": "MP4",
+      "file_size_mb": 1840.5,
+      "duration_minutes": 360,
+      "license_key": "ENT-SEC-8841"
+    },
+    {
+      "type": "DigitalMedia",
+      "item_id": "DM-002",
+      "title": "Enterprise Design Patterns eBook",
+      "price": 39.0,
+      "borrow_date": null,
+      "borrower": null,
+      "media_format": "PDF",
+      "file_size_mb": 42.5,
+      "duration_minutes": 0,
+      "license_key": "ENT-PAT-2040"
+    }
+  ],
+  "audit_logs": [
+    {
+      "timestamp": "2026-11-18T10:15:00",
+      "action": "CHECKED_OUT",
+      "item_id": "BK-002",
+      "item_title": "Fluent Python (2nd Ed.)",
+      "actor": "Ananya Verma",
+      "details": "Borrowed on 2026-11-18; due 2026-12-02",
+      "fee_charged": 0.0
+    },
+    {
+      "timestamp": "2026-11-20T14:30:00",
+      "action": "CHECKED_OUT",
+      "item_id": "DM-001",
+      "item_title": "Cloud Native Security Bootcamp",
+      "actor": "Priya Nair",
+      "details": "Borrowed on 2026-11-20; due 2026-11-30",
+      "fee_charged": 0.0
+    },
+    {
+      "timestamp": "2026-12-01T09:05:00",
+      "action": "CHECKED_OUT",
+      "item_id": "MG-001",
+      "item_title": "ACM Queue: Distributed Data",
+      "actor": "Liam O'Connor",
+      "details": "Borrowed on 2026-12-01; due 2026-12-08",
+      "fee_charged": 0.0
+    }
+  ]
+}
